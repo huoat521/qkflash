@@ -1,0 +1,7 @@
+LR_IROM1 0x08000000 0x00040000
+{
+    ER_IROM1 0x08000000 0x00040000
+    {
+        factory_image.o (FACTORY_IMAGE, +First)
+    }
+}

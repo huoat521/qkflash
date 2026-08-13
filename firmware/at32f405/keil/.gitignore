@@ -1,0 +1,9 @@
+Objects/
+Listings/
+*.log
+*.uvguix.*
+*.uvoptx
+*.test.uvprojx
+*.build.uvprojx
+JLinkLog.txt
+EventRecorderStub.scvd

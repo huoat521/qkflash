@@ -1,0 +1,113 @@
+import type { Namespace } from "../i18n";
+
+/**
+ * Menu bar titles and items. Titles carry a `&` before the Alt accelerator;
+ * the Chinese titles keep the Latin letter in parentheses so the accelerators
+ * stay identical in both languages.
+ */
+export const menu: Namespace = {
+  en: {
+    "menu.file": "&File",
+    "menu.file.openImage": "Open image…",
+    "menu.file.saveBuffer": "Save buffer as…",
+    "menu.file.fillBuffer": "Fill buffer…",
+    "menu.file.newProject": "New project",
+    "menu.file.openProject": "Open project…",
+    "menu.file.saveProject": "Save project",
+    "menu.file.saveProjectAs": "Save project as…",
+    "menu.file.exit": "Exit",
+
+    "menu.device": "&Device",
+    "menu.device.connect": "Connect",
+    "menu.device.disconnect": "Disconnect",
+    "menu.device.detect": "Detect target…",
+    "menu.device.findChip": "Chip database…",
+    "menu.device.scanBadBlocks": "Scan bad blocks",
+    "menu.device.release": "Release flash bus",
+    "menu.device.updateFirmware": "Update programmer firmware…",
+
+    "menu.operation": "&Operation",
+    "menu.operation.auto": "Auto (erase, program, verify)",
+    "menu.operation.read": "Read…",
+    "menu.operation.program": "Write…",
+    "menu.operation.verify": "Verify…",
+    "menu.operation.erase": "Erase…",
+    "menu.operation.blankCheck": "Blank check…",
+    "menu.operation.stop": "Stop",
+    "menu.operation.options": "Options…",
+
+    "menu.buffer": "&Buffer",
+    "menu.buffer.goto": "Go to address…",
+    "menu.buffer.find": "Find bytes…",
+    "menu.buffer.findNext": "Find next",
+    "menu.buffer.selectAll": "Select all",
+    "menu.buffer.copyHex": "Copy as hex",
+    "menu.buffer.copyText": "Copy as text",
+    "menu.buffer.fillSelection": "Fill selection…",
+    "menu.buffer.rangeFromSelection": "Set operation range from selection",
+
+    "menu.settings": "&Settings",
+    "menu.settings.preferences": "Preferences…",
+    "menu.settings.themeLight": "Light theme",
+    "menu.settings.themeDark": "Dark theme",
+    "menu.settings.themeSystem": "Follow the system",
+    "menu.settings.languageEn": "English",
+    "menu.settings.languageZh": "简体中文",
+
+    "menu.help": "&Help",
+    "menu.help.workflow": "Workflow guide",
+    "menu.help.about": "About QKFlash",
+  },
+  "zh-CN": {
+    "menu.file": "文件(&F)",
+    "menu.file.openImage": "打开数据…",
+    "menu.file.saveBuffer": "缓冲区另存为…",
+    "menu.file.fillBuffer": "填充缓冲区…",
+    "menu.file.newProject": "新建工程",
+    "menu.file.openProject": "打开工程…",
+    "menu.file.saveProject": "保存工程",
+    "menu.file.saveProjectAs": "工程另存为…",
+    "menu.file.exit": "退出",
+
+    "menu.device": "设备(&D)",
+    "menu.device.connect": "连接",
+    "menu.device.disconnect": "断开连接",
+    "menu.device.detect": "检测目标芯片…",
+    "menu.device.findChip": "芯片库…",
+    "menu.device.scanBadBlocks": "扫描坏块",
+    "menu.device.release": "释放闪存总线",
+    "menu.device.updateFirmware": "更新编程器固件…",
+
+    "menu.operation": "操作(&O)",
+    "menu.operation.auto": "自动(擦除、写入、校验)",
+    "menu.operation.read": "读取…",
+    "menu.operation.program": "写入…",
+    "menu.operation.verify": "校验…",
+    "menu.operation.erase": "擦除…",
+    "menu.operation.blankCheck": "查空…",
+    "menu.operation.stop": "停止",
+    "menu.operation.options": "选项…",
+
+    "menu.buffer": "缓冲区(&B)",
+    "menu.buffer.goto": "转到地址…",
+    "menu.buffer.find": "查找字节…",
+    "menu.buffer.findNext": "查找下一个",
+    "menu.buffer.selectAll": "全选",
+    "menu.buffer.copyHex": "复制为十六进制",
+    "menu.buffer.copyText": "复制为文本",
+    "menu.buffer.fillSelection": "填充选区…",
+    "menu.buffer.rangeFromSelection": "以选区设置操作范围",
+
+    "menu.settings": "设置(&S)",
+    "menu.settings.preferences": "首选项…",
+    "menu.settings.themeLight": "浅色主题",
+    "menu.settings.themeDark": "深色主题",
+    "menu.settings.themeSystem": "跟随系统",
+    "menu.settings.languageEn": "English",
+    "menu.settings.languageZh": "简体中文",
+
+    "menu.help": "帮助(&H)",
+    "menu.help.workflow": "操作流程指南",
+    "menu.help.about": "关于 QKFlash",
+  },
+};

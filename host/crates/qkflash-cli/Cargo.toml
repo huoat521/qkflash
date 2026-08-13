@@ -1,0 +1,13 @@
+[package]
+name = "qkflash"
+version = "0.1.0"
+edition = "2024"
+description = "Command-line client for QKFlash programmers"
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+ctrlc = "3.4"
+qkflash-core = { path = "../qkflash-core" }
